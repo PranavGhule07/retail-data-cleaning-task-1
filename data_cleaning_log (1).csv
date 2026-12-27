@@ -1,0 +1,18 @@
+Issue,Action Taken
+Exact duplicate rows,Removed exact duplicate rows
+Extra spaces in text,Trimmed extra spaces
+City name inconsistencies,Standardized city names
+Date format inconsistencies,Converted dates to datetime
+Missing unit prices,Filled missing values with median
+Discount format inconsistencies,Standardized discount percentages
+Missing discounts,Filled missing values with mode
+Payment method inconsistencies,Standardized payment method names
+Missing payment methods,Replaced blanks with Unknown
+Missing states,Replaced blanks with Unknown
+Missing ratings,Kept missing ratings as NaN
+Invalid ratings,Changed invalid ratings to NaN
+Invalid quantities,Changed invalid quantities to NaN
+Category inconsistencies,Standardized category names and spelling
+Delivery status inconsistencies,Standardized delivery status capitalization
+Customer name formatting,Standardized customer name capitalization
+Duplicate Order IDs,Flagged 6 suspicious records for manual review; records retained

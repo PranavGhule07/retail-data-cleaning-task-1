@@ -1,0 +1,7 @@
+order_id,order_date,customer_name,city,state,category,product,quantity,unit_price,discount,payment_method,delivery_status,rating,order_id_issue
+ORD-106083,2025-07-25,Ishita Menon,Bhubaneswar,Odisha,Electronics,Wireless Earbuds,1.0,1299.0,0.0,UPI,Delivered,,True
+ORD-107544,2025-08-21,Simran Iyer,Delhi,Delhi,Sports,Badminton Racket,3.0,899.0,25.0,UPI,Delivered,4.0,True
+ORD-106083,2025-10-03,Ishita Banerjee,Chandigarh,Chandigarh,Home & Kitchen,Pressure Cooker 3L,1.0,1599.0,5.0,UPI,Delivered,5.0,True
+ORD-107544,2025-07-09,Abhishek Joshi,Chennai,Tamil Nadu,Electronics,USB-C Cable,2.0,299.0,0.0,UPI,Delivered,4.0,True
+ORD-106171,2025-04-01,Tanvi Verma,Pune,Maharashtra,Sports,Yoga Mat,1.0,539.0,10.0,Cash on Delivery,Delivered,3.0,True
+ORD-106171,2025-03-17,Nikhil Bhat,Gurugram,Haryana,Electronics,Bluetooth Speaker,5.0,1799.0,10.0,UPI,In Transit,,True
